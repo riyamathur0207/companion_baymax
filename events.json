@@ -1,0 +1,31 @@
+[
+    {
+      "city": "san jose",
+      "title": "Community Tea & Talk",
+      "when": "Weds 3–4pm",
+      "where": "Rosewood Senior Center",
+      "description": "Friendly chat over tea. Bring a friend!"
+    },
+    {
+      "city": "san jose",
+      "title": "Gentle Yoga",
+      "when": "Mon 10–11am",
+      "where": "Willow Glen Park Lawn",
+      "description": "Light stretching and breathing together."
+    },
+    {
+      "city": "austin",
+      "title": "Knitting Circle",
+      "when": "Fri 1–2:30pm",
+      "where": "North Branch Library",
+      "description": "Bring your yarn; beginners welcome."
+    },
+    {
+      "city": "austin",
+      "title": "Neighborhood Walk",
+      "when": "Sat 9–9:45am",
+      "where": "Oak Meadow Trail",
+      "description": "Slow pace, benches along the way."
+    }
+  ]
+  
